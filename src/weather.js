@@ -667,6 +667,8 @@ export default {
                     enabledThreshold: 50,
                     // symbol and radius are per-point, inside the series data
                 },
+                // the default 'xy' would capture scrolling gestures
+                findNearestPointBy: 'x',
                 dataGrouping: {
                     enabled: true,
                     groupAll: true,
